@@ -1,127 +1,61 @@
-<div align="center">
+<a href="https://sintsun.github.io/SintsunWebsite/"><img src="images/readme/hero.svg" width="100%" alt="The name Steven spelled out in Connect Four discs, with four red discs in a row" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=250&section=header&text=STEVEN%20TANG&fontSize=56&fontColor=E6F7FF&fontAlignY=40&desc=AI%20ENGINEER%20%20%E2%80%A2%20%20DATA%20%20%E2%80%A2%20%20SOFTWARE&descSize=17&descAlignY=62&descColor=22D3EE" width="100%" alt="Steven Tang — AI Engineer, Data, Software" />
+# Steven Tang
 
-<br />
+**AI engineer in Hong Kong. I connect language models to the tools people already use.**
 
-### Building useful things with code, data, and AI.
+I studied computer and data engineering, and I learn by building: automations that sort an inbox or find jobs, a camera that maps where shoppers look, an Arduino station that reads vital signs. Right now I'm learning Node.js, and I'm open to interesting projects and collaboration.
 
-Hong Kong 🇭🇰 &nbsp; · &nbsp; Computer & Data Engineering Graduate &nbsp; · &nbsp; Learning Node.js
+<p><a href="https://sintsun.github.io/SintsunWebsite/"><img src="images/readme/link-portfolio.svg" width="24.95%" alt="Portfolio website" /></a><a href="https://www.linkedin.com/in/sin-tsun-tang-291676268/"><img src="images/readme/link-linkedin.svg" width="24.95%" alt="LinkedIn" /></a><a href="mailto:sintsun01@gmail.com"><img src="images/readme/link-email.svg" width="24.95%" alt="Email" /></a><a href="https://www.instagram.com/sintsun01"><img src="images/readme/link-instagram.svg" width="24.95%" alt="Instagram" /></a></p>
 
-<br />
+## What I've built
 
-<a href="https://sintsun.github.io/SintsunWebsite/">
-  <img src="images/badges/portfolio.svg" width="110" height="32" alt="Portfolio" />
-</a>
-<a href="mailto:sintsun01@gmail.com"><img src="images/badges/email.svg" width="110" height="32" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/sin-tsun-tang-291676268/"><img src="images/badges/linkedin.svg" width="110" height="32" alt="LinkedIn" /></a>
+### AI and automation
 
-</div>
+<p><a href="https://github.com/Sintsun/EarningsGrokAgent"><img src="images/readme/project-earnings.svg" width="24.95%" alt="Earnings Grok Agent" /></a><a href="https://github.com/Sintsun/Daily-Ai-Job-Scout"><img src="images/readme/project-jobs.svg" width="24.95%" alt="Daily AI Job Scout" /></a><a href="https://github.com/Sintsun/Whatsapp-To-Vector-DataBase"><img src="images/readme/project-whatsapp.svg" width="24.95%" alt="WhatsApp to Vector Database" /></a><a href="https://github.com/Sintsun/n8nEmailAutomationWorkflow"><img src="images/readme/project-email.svg" width="24.95%" alt="n8n Email Automation" /></a></p>
 
-<br />
+- **[Earnings Grok Agent](https://github.com/Sintsun/EarningsGrokAgent)** gathers market news, Reddit posts, and price history, then has Grok write an earnings view in Traditional Chinese. Built with LangGraph and FastAPI.
+- **[Daily AI Job Scout](https://github.com/Sintsun/Daily-Ai-Job-Scout)** searches Hong Kong and remote tech jobs, filters them with AWS Bedrock, and emails a report every day. Built with n8n and DynamoDB.
+- **[WhatsApp to Vector Database](https://github.com/Sintsun/Whatsapp-To-Vector-DataBase)** turns exported customer chats into question-and-answer sessions, ready to summarise and search. Built with Python and n8n.
+- **[n8n Email Automation](https://github.com/Sintsun/n8nEmailAutomationWorkflow)** sorts each day's Gmail with Grok, checks for attachments, and files the results in Notion.
 
----
+### Vision, health, and hardware
 
-## 01 &nbsp; About
+<p><a href="https://github.com/Sintsun/Retail-CustomerAnalysisSystemUsingRealSense"><img src="images/readme/project-retail.webp" width="24.95%" alt="Retail Customer Analysis: a 3D model of the store" /></a><a href="https://github.com/Sintsun/Elderly-Health-Telemedical-System"><img src="images/readme/project-telemedical.webp" width="24.95%" alt="Elderly Health Telemedical System: the circuit board showing a heart rate" /></a><a href="https://github.com/Sintsun/Smart-health-monitoring-by-detecting-human-eyes-irises-and-pupils"><img src="images/readme/project-pupil.webp" width="24.95%" alt="Smart Health Monitoring: a participant at a laptop" /></a><a href="https://github.com/Sintsun/Receipt_Detection_Tool"><img src="images/readme/project-receipts.webp" width="24.95%" alt="Receipt Detection Tool: two receipts with crop marks" /></a></p>
 
-Hi, I’m Steven — a Computer and Data Engineering graduate based in Hong Kong. I’m interested in building practical software and exploring how AI and data can help solve real-world problems.
+- **[Retail Customer Analysis](https://github.com/Sintsun/Retail-CustomerAnalysisSystemUsingRealSense)** tracks which way shoppers face with an Intel RealSense camera and draws heatmaps from a 3D model of the store. Built with Python, OpenCV, and MediaPipe.
+- **[Elderly Health Telemedical System](https://github.com/Sintsun/Elderly-Health-Telemedical-System)** measures heart rate, blood oxygen, temperature, and blood pressure on an Arduino, with RFID sign-in and cloud records.
+- **[Smart Health Monitoring](https://github.com/Sintsun/Smart-health-monitoring-by-detecting-human-eyes-irises-and-pupils)** is my final-year project. It tests whether a phone camera can read stress from pupil size, using two Tetris experiments analysed in R.
+- **[Receipt Detection Tool](https://github.com/Sintsun/Receipt_Detection_Tool)** finds every receipt in a photo and crops each one out. Built with Python and OpenCV.
 
-**FOCUS** &nbsp; AI · Machine Learning · Software Development  
-**LEARNING** &nbsp; Node.js  
-**OPEN TO** &nbsp; Interesting projects and collaboration
+I've also built Connect Four twice, in [C++](https://github.com/Sintsun/Connect-4-CPP) and in [Java](https://github.com/Sintsun/Connect-4-Java), which is where the board at the top comes from.
 
-<br />
+## Tech stack
 
-## 02 &nbsp; Tech Stack
+<img src="images/readme/stack.svg" width="100%" alt="A Connect Four board with seven stacks of tools, listed as text below" />
 
-<p><strong>01 &nbsp; Languages</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,r&theme=dark" alt="Python, C++, Java, JavaScript, R" />
-</p>
+<details>
+<summary>See the stack as a list</summary>
 
-<p><strong>02 &nbsp; Web & Desktop</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,electron&theme=dark" alt="React, Node.js, Electron" />
-</p>
+- **Languages:** Python, C++, Java
+- **Web:** JavaScript, React, Node.js, Electron
+- **AI:** PyTorch, TensorFlow, OpenCV
+- **Data:** R, MySQL, n8n
+- **Cloud:** AWS, Docker, Linux
+- **Workflow:** Git, GitHub, GitHub Actions, VS Code
+- **Making:** Figma, Arduino, Raspberry Pi
 
-<p><strong>03 &nbsp; AI & Machine Learning</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow&theme=dark" alt="PyTorch, TensorFlow" />
-</p>
+</details>
 
-<p><strong>04 &nbsp; Cloud, DevOps & Tools</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,mysql,git,github,githubactions,vscode&theme=dark" alt="AWS, Docker, Linux, MySQL, Git, GitHub, GitHub Actions, Visual Studio Code" />
-</p>
+## AWS certifications
 
-<p><strong>05 &nbsp; Design & Hardware</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,arduino,raspberrypi&theme=dark" alt="Figma, Arduino, Raspberry Pi" />
-</p>
+<a href="https://www.credly.com/badges/107757e2-4d51-44d1-b447-7252db3deebb/linked_in?t=t4cj23"><img src="images/aws-certified-ai-practitioner.png" width="130" alt="AWS Certified AI Practitioner badge" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.credly.com/badges/9b5ef6e4-5dce-444e-959a-b136bc73bd0a"><img src="images/aws-certified-cloud-practitioner.png" width="130" alt="AWS Certified Cloud Practitioner badge" /></a>
 
-<br />
+Check them on Credly: [AI Practitioner](https://www.credly.com/badges/107757e2-4d51-44d1-b447-7252db3deebb/linked_in?t=t4cj23) and [Cloud Practitioner](https://www.credly.com/badges/9b5ef6e4-5dce-444e-959a-b136bc73bd0a).
 
-## 03 &nbsp; Certifications
+## GitHub activity
 
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="300">
-      <a href="https://www.credly.com/badges/107757e2-4d51-44d1-b447-7252db3deebb/linked_in?t=t4cj23">
-        <img src="images/aws-certified-ai-practitioner.png" width="100" alt="AWS Certified AI Practitioner" />
-      </a>
-      <br /><br />
-      <strong>AWS Certified AI Practitioner</strong>
-      <br /><br />
-      <a href="https://www.credly.com/badges/107757e2-4d51-44d1-b447-7252db3deebb/linked_in?t=t4cj23">View credential ↗</a>
-    </td>
-    <td align="center" width="300">
-      <a href="https://www.credly.com/badges/9b5ef6e4-5dce-444e-959a-b136bc73bd0a">
-        <img src="images/aws-certified-cloud-practitioner.png" width="100" alt="AWS Certified Cloud Practitioner" />
-      </a>
-      <br /><br />
-      <strong>AWS Certified Cloud Practitioner</strong>
-      <br /><br />
-      <a href="https://www.credly.com/badges/9b5ef6e4-5dce-444e-959a-b136bc73bd0a">View credential ↗</a>
-    </td>
-  </tr>
-</table>
-
-</div>
-
-<br />
-
-## 04 &nbsp; GitHub Activity
-
-<div align="center">
-
-<a href="https://github.com/sintsun">
-  <img src="https://github-readme-stats-iota-two-40.vercel.app/api?username=sintsun&show_icons=true&count_private=true&hide_title=true&title_color=22D3EE&text_color=CBD5E1&icon_color=22D3EE&bg_color=0F172A&hide_border=true&border_radius=12" width="480" alt="Steven's GitHub statistics" />
-</a>
-
-</div>
-
-<br />
-
-## 05 &nbsp; Find Me Online
-
-<div align="center">
-
-<a href="https://github.com/sintsun"><img src="images/badges/github-projects.svg" width="110" height="32" alt="GitHub" /></a>&nbsp;
-<a href="https://www.linkedin.com/in/sin-tsun-tang-291676268/"><img src="images/badges/linkedin.svg" width="110" height="32" alt="LinkedIn" /></a>&nbsp;
-<a href="mailto:sintsun01@gmail.com"><img src="images/badges/email.svg" width="110" height="32" alt="Email" /></a>&nbsp;
-<a href="https://www.instagram.com/sintsun01"><img src="images/badges/instagram.svg" width="110" height="32" alt="Instagram" /></a>&nbsp;
-<a href="https://sintsun.github.io/SintsunWebsite/"><img src="images/badges/portfolio.svg" width="110" height="32" alt="Portfolio" /></a>
-
-<br /><br />
-
-<sub>ALWAYS LEARNING &nbsp;·&nbsp; BUILDING WITH PURPOSE</sub>
-
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0B1220&height=70&section=footer" width="100%" alt="" />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-iota-two-40.vercel.app/api?username=sintsun&show_icons=true&count_private=true&hide_title=true&hide_border=true&hide=issues%2Ccontribs&disable_animations=true&bg_color=00000000&text_color=E6EDF3&icon_color=FFCE3D&ring_color=FFCE3D&title_color=FFCE3D" />
+  <img src="https://github-readme-stats-iota-two-40.vercel.app/api?username=sintsun&show_icons=true&count_private=true&hide_title=true&hide_border=true&hide=issues%2Ccontribs&disable_animations=true&bg_color=00000000&text_color=1F2328&icon_color=3A41CF&ring_color=3A41CF&title_color=3A41CF" width="420" alt="Steven's GitHub statistics" />
+</picture>
